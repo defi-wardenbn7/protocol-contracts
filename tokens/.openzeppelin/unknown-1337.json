@@ -2,8 +2,8 @@
   "manifestVersion": "3.1",
   "impls": {
     "b73593c19e57083cf41aac8b662d716070ebb91ea2c9d98b275486f18a8a6a90": {
-      "address": "0x345cA3e014Aaf5dcA488057592ee47305D9B3e10",
-      "txHash": "0x3731ab8468605b617b4a346d3b8c8687cb5de0a204300487bb8aec23db0fb5b0",
+      "address": "0xd955b22f47759d249740F8569f866fF55C0EC37D",
+      "txHash": "0x0e9081f63c6d5e7ca2dbde515659d386b8c252000d8275eb015a89d456edabce",
       "layout": {
         "storage": [
           {
@@ -51,13 +51,13 @@
           {
             "contract": "ERC721Upgradeable",
             "label": "_holderTokens",
-            "type": "t_mapping(t_address,t_struct(UintSet)6849_storage)",
+            "type": "t_mapping(t_address,t_struct(UintSet)6643_storage)",
             "src": "../@openzeppelin/contracts-upgradeable/token/ERC721/ERC721Upgradeable.sol:34"
           },
           {
             "contract": "ERC721Upgradeable",
             "label": "_tokenOwners",
-            "type": "t_struct(UintToAddressMap)6226_storage",
+            "type": "t_struct(UintToAddressMap)6020_storage",
             "src": "../@openzeppelin/contracts-upgradeable/token/ERC721/ERC721Upgradeable.sol:37"
           },
           {
@@ -153,13 +153,13 @@
           {
             "contract": "AbstractRoyalties",
             "label": "royalties",
-            "type": "t_mapping(t_uint256,t_array(t_struct(Part)8118_storage)dyn_storage)",
+            "type": "t_mapping(t_uint256,t_array(t_struct(Part)7912_storage)dyn_storage)",
             "src": "../@rarible/royalties/contracts/impl/AbstractRoyalties.sol:8"
           },
           {
             "contract": "ERC721Lazy",
             "label": "creators",
-            "type": "t_mapping(t_uint256,t_array(t_struct(Part)8118_storage)dyn_storage)",
+            "type": "t_mapping(t_uint256,t_array(t_struct(Part)7912_storage)dyn_storage)",
             "src": "erc-721/ERC721Lazy.sol:15"
           },
           {
@@ -206,13 +206,13 @@
           "t_array(t_uint256)49_storage": {
             "label": "uint256[49]"
           },
-          "t_mapping(t_uint256,t_array(t_struct(Part)8118_storage)dyn_storage)": {
+          "t_mapping(t_uint256,t_array(t_struct(Part)7912_storage)dyn_storage)": {
             "label": "mapping(uint256 => struct LibPart.Part[])"
           },
-          "t_array(t_struct(Part)8118_storage)dyn_storage": {
+          "t_array(t_struct(Part)7912_storage)dyn_storage": {
             "label": "struct LibPart.Part[]"
           },
-          "t_struct(Part)8118_storage": {
+          "t_struct(Part)7912_storage": {
             "label": "struct LibPart.Part",
             "members": [
               {
@@ -243,19 +243,19 @@
           "t_bool": {
             "label": "bool"
           },
-          "t_mapping(t_address,t_struct(UintSet)6849_storage)": {
+          "t_mapping(t_address,t_struct(UintSet)6643_storage)": {
             "label": "mapping(address => struct EnumerableSetUpgradeable.UintSet)"
           },
-          "t_struct(UintSet)6849_storage": {
+          "t_struct(UintSet)6643_storage": {
             "label": "struct EnumerableSetUpgradeable.UintSet",
             "members": [
               {
                 "label": "_inner",
-                "type": "t_struct(Set)6463_storage"
+                "type": "t_struct(Set)6257_storage"
               }
             ]
           },
-          "t_struct(Set)6463_storage": {
+          "t_struct(Set)6257_storage": {
             "label": "struct EnumerableSetUpgradeable.Set",
             "members": [
               {
@@ -274,21 +274,21 @@
           "t_mapping(t_bytes32,t_uint256)": {
             "label": "mapping(bytes32 => uint256)"
           },
-          "t_struct(UintToAddressMap)6226_storage": {
+          "t_struct(UintToAddressMap)6020_storage": {
             "label": "struct EnumerableMapUpgradeable.UintToAddressMap",
             "members": [
               {
                 "label": "_inner",
-                "type": "t_struct(Map)5908_storage"
+                "type": "t_struct(Map)5702_storage"
               }
             ]
           },
-          "t_struct(Map)5908_storage": {
+          "t_struct(Map)5702_storage": {
             "label": "struct EnumerableMapUpgradeable.Map",
             "members": [
               {
                 "label": "_entries",
-                "type": "t_array(t_struct(MapEntry)5900_storage)dyn_storage"
+                "type": "t_array(t_struct(MapEntry)5694_storage)dyn_storage"
               },
               {
                 "label": "_indexes",
@@ -296,10 +296,10 @@
               }
             ]
           },
-          "t_array(t_struct(MapEntry)5900_storage)dyn_storage": {
+          "t_array(t_struct(MapEntry)5694_storage)dyn_storage": {
             "label": "struct EnumerableMapUpgradeable.MapEntry[]"
           },
-          "t_struct(MapEntry)5900_storage": {
+          "t_struct(MapEntry)5694_storage": {
             "label": "struct EnumerableMapUpgradeable.MapEntry",
             "members": [
               {
@@ -334,8 +334,8 @@
       }
     },
     "d478e4e41d4f96e2cf85c06bbf3e22057d5aa796fb79587fcaca37fa6982286b": {
-      "address": "0x2C2B9C9a4a25e24B174f26114e8926a9f2128FE4",
-      "txHash": "0xd00bee3eba258ee6e0404ca2e6f96163a4234151696f0128c7b50a20f880dc04",
+      "address": "0x88CE426640C8CCB6B9cBdC7c7F9AbC17b41D8f27",
+      "txHash": "0x29b862d270c75792b69a12bbc4a07539b3fa73fe50ac1cd183ee77c475dd3a5c",
       "layout": {
         "storage": [
           {
@@ -473,13 +473,13 @@
           {
             "contract": "AbstractRoyalties",
             "label": "royalties",
-            "type": "t_mapping(t_uint256,t_array(t_struct(Part)8118_storage)dyn_storage)",
+            "type": "t_mapping(t_uint256,t_array(t_struct(Part)7912_storage)dyn_storage)",
             "src": "../@rarible/royalties/contracts/impl/AbstractRoyalties.sol:8"
           },
           {
             "contract": "ERC1155Lazy",
             "label": "creators",
-            "type": "t_mapping(t_uint256,t_array(t_struct(Part)8118_storage)dyn_storage)",
+            "type": "t_mapping(t_uint256,t_array(t_struct(Part)7912_storage)dyn_storage)",
             "src": "erc-1155/ERC1155Lazy.sol:25"
           },
           {
@@ -550,13 +550,13 @@
           "t_array(t_uint256)49_storage": {
             "label": "uint256[49]"
           },
-          "t_mapping(t_uint256,t_array(t_struct(Part)8118_storage)dyn_storage)": {
+          "t_mapping(t_uint256,t_array(t_struct(Part)7912_storage)dyn_storage)": {
             "label": "mapping(uint256 => struct LibPart.Part[])"
           },
-          "t_array(t_struct(Part)8118_storage)dyn_storage": {
+          "t_array(t_struct(Part)7912_storage)dyn_storage": {
             "label": "struct LibPart.Part[]"
           },
-          "t_struct(Part)8118_storage": {
+          "t_struct(Part)7912_storage": {
             "label": "struct LibPart.Part",
             "members": [
               {
@@ -616,7 +616,7 @@
     }
   },
   "admin": {
-    "address": "0xf25186B5081Ff5cE73482AD761DB0eB0d25abfBF",
-    "txHash": "0xb5cff22e838c0caa2eb670ea7daa148b5c7eededa9e611bd493f484478b44102"
+    "address": "0xABdAfa12E22e0278807D5A3c604D0988d483F28F",
+    "txHash": "0xcc530c03aa23252c6777a8dc3da9acfebb458f272279600774c40a670dbee4f9"
   }
 }
