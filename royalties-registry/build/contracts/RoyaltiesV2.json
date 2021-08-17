@@ -78,18 +78,18 @@
     "absolutePath": "@rarible/royalties/contracts/RoyaltiesV2.sol",
     "exportedSymbols": {
       "LibPart": [
-        1324
+        1371
       ],
       "RoyaltiesV2": [
-        1385
+        1432
       ]
     },
-    "id": 1386,
+    "id": 1433,
     "license": "MIT",
     "nodeType": "SourceUnit",
     "nodes": [
       {
-        "id": 1367,
+        "id": 1414,
         "literals": [
           "solidity",
           ">=",
@@ -100,25 +100,25 @@
           ".0"
         ],
         "nodeType": "PragmaDirective",
-        "src": "33:31:13"
+        "src": "33:31:15"
       },
       {
-        "id": 1368,
+        "id": 1415,
         "literals": [
           "abicoder",
           "v2"
         ],
         "nodeType": "PragmaDirective",
-        "src": "65:19:13"
+        "src": "65:19:15"
       },
       {
         "absolutePath": "@rarible/royalties/contracts/LibPart.sol",
         "file": "./LibPart.sol",
-        "id": 1369,
+        "id": 1416,
         "nodeType": "ImportDirective",
-        "scope": 1386,
-        "sourceUnit": 1325,
-        "src": "86:23:13",
+        "scope": 1433,
+        "sourceUnit": 1372,
+        "src": "86:23:15",
         "symbolAliases": [],
         "unitAlias": ""
       },
@@ -128,31 +128,31 @@
         "contractDependencies": [],
         "contractKind": "interface",
         "fullyImplemented": false,
-        "id": 1385,
+        "id": 1432,
         "linearizedBaseContracts": [
-          1385
+          1432
         ],
         "name": "RoyaltiesV2",
         "nodeType": "ContractDefinition",
         "nodes": [
           {
             "anonymous": false,
-            "id": 1376,
+            "id": 1423,
             "name": "RoyaltiesSet",
             "nodeType": "EventDefinition",
             "parameters": {
-              "id": 1375,
+              "id": 1422,
               "nodeType": "ParameterList",
               "parameters": [
                 {
                   "constant": false,
-                  "id": 1371,
+                  "id": 1418,
                   "indexed": false,
                   "mutability": "mutable",
                   "name": "tokenId",
                   "nodeType": "VariableDeclaration",
-                  "scope": 1376,
-                  "src": "158:15:13",
+                  "scope": 1423,
+                  "src": "158:15:15",
                   "stateVariable": false,
                   "storageLocation": "default",
                   "typeDescriptions": {
@@ -160,10 +160,10 @@
                     "typeString": "uint256"
                   },
                   "typeName": {
-                    "id": 1370,
+                    "id": 1417,
                     "name": "uint256",
                     "nodeType": "ElementaryTypeName",
-                    "src": "158:7:13",
+                    "src": "158:7:15",
                     "typeDescriptions": {
                       "typeIdentifier": "t_uint256",
                       "typeString": "uint256"
@@ -173,66 +173,66 @@
                 },
                 {
                   "constant": false,
-                  "id": 1374,
+                  "id": 1421,
                   "indexed": false,
                   "mutability": "mutable",
                   "name": "royalties",
                   "nodeType": "VariableDeclaration",
-                  "scope": 1376,
-                  "src": "175:24:13",
+                  "scope": 1423,
+                  "src": "175:24:15",
                   "stateVariable": false,
                   "storageLocation": "default",
                   "typeDescriptions": {
-                    "typeIdentifier": "t_array$_t_struct$_Part_$1304_memory_ptr_$dyn_memory_ptr",
+                    "typeIdentifier": "t_array$_t_struct$_Part_$1351_memory_ptr_$dyn_memory_ptr",
                     "typeString": "struct LibPart.Part[]"
                   },
                   "typeName": {
                     "baseType": {
-                      "id": 1372,
+                      "id": 1419,
                       "name": "LibPart.Part",
                       "nodeType": "UserDefinedTypeName",
-                      "referencedDeclaration": 1304,
-                      "src": "175:12:13",
+                      "referencedDeclaration": 1351,
+                      "src": "175:12:15",
                       "typeDescriptions": {
-                        "typeIdentifier": "t_struct$_Part_$1304_storage_ptr",
+                        "typeIdentifier": "t_struct$_Part_$1351_storage_ptr",
                         "typeString": "struct LibPart.Part"
                       }
                     },
-                    "id": 1373,
+                    "id": 1420,
                     "nodeType": "ArrayTypeName",
-                    "src": "175:14:13",
+                    "src": "175:14:15",
                     "typeDescriptions": {
-                      "typeIdentifier": "t_array$_t_struct$_Part_$1304_storage_$dyn_storage_ptr",
+                      "typeIdentifier": "t_array$_t_struct$_Part_$1351_storage_$dyn_storage_ptr",
                       "typeString": "struct LibPart.Part[]"
                     }
                   },
                   "visibility": "internal"
                 }
               ],
-              "src": "157:43:13"
+              "src": "157:43:15"
             },
-            "src": "139:62:13"
+            "src": "139:62:15"
           },
           {
             "functionSelector": "cad96cca",
-            "id": 1384,
+            "id": 1431,
             "implemented": false,
             "kind": "function",
             "modifiers": [],
             "name": "getRaribleV2Royalties",
             "nodeType": "FunctionDefinition",
             "parameters": {
-              "id": 1379,
+              "id": 1426,
               "nodeType": "ParameterList",
               "parameters": [
                 {
                   "constant": false,
-                  "id": 1378,
+                  "id": 1425,
                   "mutability": "mutable",
                   "name": "id",
                   "nodeType": "VariableDeclaration",
-                  "scope": 1384,
-                  "src": "238:10:13",
+                  "scope": 1431,
+                  "src": "238:10:15",
                   "stateVariable": false,
                   "storageLocation": "default",
                   "typeDescriptions": {
@@ -240,10 +240,10 @@
                     "typeString": "uint256"
                   },
                   "typeName": {
-                    "id": 1377,
+                    "id": 1424,
                     "name": "uint256",
                     "nodeType": "ElementaryTypeName",
-                    "src": "238:7:13",
+                    "src": "238:7:15",
                     "typeDescriptions": {
                       "typeIdentifier": "t_uint256",
                       "typeString": "uint256"
@@ -252,73 +252,73 @@
                   "visibility": "internal"
                 }
               ],
-              "src": "237:12:13"
+              "src": "237:12:15"
             },
             "returnParameters": {
-              "id": 1383,
+              "id": 1430,
               "nodeType": "ParameterList",
               "parameters": [
                 {
                   "constant": false,
-                  "id": 1382,
+                  "id": 1429,
                   "mutability": "mutable",
                   "name": "",
                   "nodeType": "VariableDeclaration",
-                  "scope": 1384,
-                  "src": "273:21:13",
+                  "scope": 1431,
+                  "src": "273:21:15",
                   "stateVariable": false,
                   "storageLocation": "memory",
                   "typeDescriptions": {
-                    "typeIdentifier": "t_array$_t_struct$_Part_$1304_memory_ptr_$dyn_memory_ptr",
+                    "typeIdentifier": "t_array$_t_struct$_Part_$1351_memory_ptr_$dyn_memory_ptr",
                     "typeString": "struct LibPart.Part[]"
                   },
                   "typeName": {
                     "baseType": {
-                      "id": 1380,
+                      "id": 1427,
                       "name": "LibPart.Part",
                       "nodeType": "UserDefinedTypeName",
-                      "referencedDeclaration": 1304,
-                      "src": "273:12:13",
+                      "referencedDeclaration": 1351,
+                      "src": "273:12:15",
                       "typeDescriptions": {
-                        "typeIdentifier": "t_struct$_Part_$1304_storage_ptr",
+                        "typeIdentifier": "t_struct$_Part_$1351_storage_ptr",
                         "typeString": "struct LibPart.Part"
                       }
                     },
-                    "id": 1381,
+                    "id": 1428,
                     "nodeType": "ArrayTypeName",
-                    "src": "273:14:13",
+                    "src": "273:14:15",
                     "typeDescriptions": {
-                      "typeIdentifier": "t_array$_t_struct$_Part_$1304_storage_$dyn_storage_ptr",
+                      "typeIdentifier": "t_array$_t_struct$_Part_$1351_storage_$dyn_storage_ptr",
                       "typeString": "struct LibPart.Part[]"
                     }
                   },
                   "visibility": "internal"
                 }
               ],
-              "src": "272:23:13"
+              "src": "272:23:15"
             },
-            "scope": 1385,
-            "src": "207:89:13",
+            "scope": 1432,
+            "src": "207:89:15",
             "stateMutability": "view",
             "virtual": false,
             "visibility": "external"
           }
         ],
-        "scope": 1386,
-        "src": "111:187:13"
+        "scope": 1433,
+        "src": "111:187:15"
       }
     ],
-    "src": "33:266:13"
+    "src": "33:266:15"
   },
   "legacyAST": {
     "attributes": {
       "absolutePath": "@rarible/royalties/contracts/RoyaltiesV2.sol",
       "exportedSymbols": {
         "LibPart": [
-          1324
+          1371
         ],
         "RoyaltiesV2": [
-          1385
+          1432
         ]
       },
       "license": "MIT"
@@ -336,9 +336,9 @@
             ".0"
           ]
         },
-        "id": 1367,
+        "id": 1414,
         "name": "PragmaDirective",
-        "src": "33:31:13"
+        "src": "33:31:15"
       },
       {
         "attributes": {
@@ -347,24 +347,24 @@
             "v2"
           ]
         },
-        "id": 1368,
+        "id": 1415,
         "name": "PragmaDirective",
-        "src": "65:19:13"
+        "src": "65:19:15"
       },
       {
         "attributes": {
-          "SourceUnit": 1325,
+          "SourceUnit": 1372,
           "absolutePath": "@rarible/royalties/contracts/LibPart.sol",
           "file": "./LibPart.sol",
-          "scope": 1386,
+          "scope": 1433,
           "symbolAliases": [
             null
           ],
           "unitAlias": ""
         },
-        "id": 1369,
+        "id": 1416,
         "name": "ImportDirective",
-        "src": "86:23:13"
+        "src": "86:23:15"
       },
       {
         "attributes": {
@@ -378,10 +378,10 @@
           "contractKind": "interface",
           "fullyImplemented": false,
           "linearizedBaseContracts": [
-            1385
+            1432
           ],
           "name": "RoyaltiesV2",
-          "scope": 1386
+          "scope": 1433
         },
         "children": [
           {
@@ -398,7 +398,7 @@
                       "indexed": false,
                       "mutability": "mutable",
                       "name": "tokenId",
-                      "scope": 1376,
+                      "scope": 1423,
                       "stateVariable": false,
                       "storageLocation": "default",
                       "type": "uint256",
@@ -410,14 +410,14 @@
                           "name": "uint256",
                           "type": "uint256"
                         },
-                        "id": 1370,
+                        "id": 1417,
                         "name": "ElementaryTypeName",
-                        "src": "158:7:13"
+                        "src": "158:7:15"
                       }
                     ],
-                    "id": 1371,
+                    "id": 1418,
                     "name": "VariableDeclaration",
-                    "src": "158:15:13"
+                    "src": "158:15:15"
                   },
                   {
                     "attributes": {
@@ -425,7 +425,7 @@
                       "indexed": false,
                       "mutability": "mutable",
                       "name": "royalties",
-                      "scope": 1376,
+                      "scope": 1423,
                       "stateVariable": false,
                       "storageLocation": "default",
                       "type": "struct LibPart.Part[]",
@@ -440,32 +440,32 @@
                           {
                             "attributes": {
                               "name": "LibPart.Part",
-                              "referencedDeclaration": 1304,
+                              "referencedDeclaration": 1351,
                               "type": "struct LibPart.Part"
                             },
-                            "id": 1372,
+                            "id": 1419,
                             "name": "UserDefinedTypeName",
-                            "src": "175:12:13"
+                            "src": "175:12:15"
                           }
                         ],
-                        "id": 1373,
+                        "id": 1420,
                         "name": "ArrayTypeName",
-                        "src": "175:14:13"
+                        "src": "175:14:15"
                       }
                     ],
-                    "id": 1374,
+                    "id": 1421,
                     "name": "VariableDeclaration",
-                    "src": "175:24:13"
+                    "src": "175:24:15"
                   }
                 ],
-                "id": 1375,
+                "id": 1422,
                 "name": "ParameterList",
-                "src": "157:43:13"
+                "src": "157:43:15"
               }
             ],
-            "id": 1376,
+            "id": 1423,
             "name": "EventDefinition",
-            "src": "139:62:13"
+            "src": "139:62:15"
           },
           {
             "attributes": {
@@ -477,7 +477,7 @@
                 null
               ],
               "name": "getRaribleV2Royalties",
-              "scope": 1385,
+              "scope": 1432,
               "stateMutability": "view",
               "virtual": false,
               "visibility": "external"
@@ -490,7 +490,7 @@
                       "constant": false,
                       "mutability": "mutable",
                       "name": "id",
-                      "scope": 1384,
+                      "scope": 1431,
                       "stateVariable": false,
                       "storageLocation": "default",
                       "type": "uint256",
@@ -502,19 +502,19 @@
                           "name": "uint256",
                           "type": "uint256"
                         },
-                        "id": 1377,
+                        "id": 1424,
                         "name": "ElementaryTypeName",
-                        "src": "238:7:13"
+                        "src": "238:7:15"
                       }
                     ],
-                    "id": 1378,
+                    "id": 1425,
                     "name": "VariableDeclaration",
-                    "src": "238:10:13"
+                    "src": "238:10:15"
                   }
                 ],
-                "id": 1379,
+                "id": 1426,
                 "name": "ParameterList",
-                "src": "237:12:13"
+                "src": "237:12:15"
               },
               {
                 "children": [
@@ -523,7 +523,7 @@
                       "constant": false,
                       "mutability": "mutable",
                       "name": "",
-                      "scope": 1384,
+                      "scope": 1431,
                       "stateVariable": false,
                       "storageLocation": "memory",
                       "type": "struct LibPart.Part[]",
@@ -538,42 +538,42 @@
                           {
                             "attributes": {
                               "name": "LibPart.Part",
-                              "referencedDeclaration": 1304,
+                              "referencedDeclaration": 1351,
                               "type": "struct LibPart.Part"
                             },
-                            "id": 1380,
+                            "id": 1427,
                             "name": "UserDefinedTypeName",
-                            "src": "273:12:13"
+                            "src": "273:12:15"
                           }
                         ],
-                        "id": 1381,
+                        "id": 1428,
                         "name": "ArrayTypeName",
-                        "src": "273:14:13"
+                        "src": "273:14:15"
                       }
                     ],
-                    "id": 1382,
+                    "id": 1429,
                     "name": "VariableDeclaration",
-                    "src": "273:21:13"
+                    "src": "273:21:15"
                   }
                 ],
-                "id": 1383,
+                "id": 1430,
                 "name": "ParameterList",
-                "src": "272:23:13"
+                "src": "272:23:15"
               }
             ],
-            "id": 1384,
+            "id": 1431,
             "name": "FunctionDefinition",
-            "src": "207:89:13"
+            "src": "207:89:15"
           }
         ],
-        "id": 1385,
+        "id": 1432,
         "name": "ContractDefinition",
-        "src": "111:187:13"
+        "src": "111:187:15"
       }
     ],
-    "id": 1386,
+    "id": 1433,
     "name": "SourceUnit",
-    "src": "33:266:13"
+    "src": "33:266:15"
   },
   "compiler": {
     "name": "solc",
@@ -581,7 +581,7 @@
   },
   "networks": {},
   "schemaVersion": "3.4.0",
-  "updatedAt": "2021-08-05T06:28:29.689Z",
+  "updatedAt": "2021-08-17T12:44:33.355Z",
   "devdoc": {
     "kind": "dev",
     "methods": {},
