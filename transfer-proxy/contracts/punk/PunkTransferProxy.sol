@@ -4,9 +4,10 @@ pragma solidity >=0.6.9 <0.8.0;
 pragma abicoder v2;
 
 import "@rarible/exchange-interfaces/contracts/ITransferProxy.sol";
-import "./ICryptoPunksMarket.sol";
+import "@rarible/exchange-interfaces/contracts/ICryptoPunksMarket.sol";
+import "../roles/OperatorRole.sol";
 
-contract PunkTransferProxy is ITransferProxy {
+contract PunkTransferProxy is OperatorRole, ITransferProxy {
 
     function transfer(LibAsset.Asset memory asset, address from, address to) override external {
         (address token, uint punkIndex) = abi.decode(asset.assetType.data, (address, uint));
