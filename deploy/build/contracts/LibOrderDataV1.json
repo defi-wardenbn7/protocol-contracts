@@ -24,32 +24,32 @@
     {
       "ast": {
         "nodeType": "YulBlock",
-        "src": "0:226:121",
+        "src": "0:226:120",
         "statements": [
           {
             "nodeType": "YulBlock",
-            "src": "6:3:121",
+            "src": "6:3:120",
             "statements": []
           },
           {
             "body": {
               "nodeType": "YulBlock",
-              "src": "121:103:121",
+              "src": "121:103:120",
               "statements": [
                 {
                   "nodeType": "YulAssignment",
-                  "src": "131:26:121",
+                  "src": "131:26:120",
                   "value": {
                     "arguments": [
                       {
                         "name": "headStart",
                         "nodeType": "YulIdentifier",
-                        "src": "143:9:121"
+                        "src": "143:9:120"
                       },
                       {
                         "kind": "number",
                         "nodeType": "YulLiteral",
-                        "src": "154:2:121",
+                        "src": "154:2:120",
                         "type": "",
                         "value": "32"
                       }
@@ -57,16 +57,16 @@
                     "functionName": {
                       "name": "add",
                       "nodeType": "YulIdentifier",
-                      "src": "139:3:121"
+                      "src": "139:3:120"
                     },
                     "nodeType": "YulFunctionCall",
-                    "src": "139:18:121"
+                    "src": "139:18:120"
                   },
                   "variableNames": [
                     {
                       "name": "tail",
                       "nodeType": "YulIdentifier",
-                      "src": "131:4:121"
+                      "src": "131:4:120"
                     }
                   ]
                 },
@@ -76,28 +76,28 @@
                       {
                         "name": "headStart",
                         "nodeType": "YulIdentifier",
-                        "src": "173:9:121"
+                        "src": "173:9:120"
                       },
                       {
                         "arguments": [
                           {
                             "name": "value0",
                             "nodeType": "YulIdentifier",
-                            "src": "188:6:121"
+                            "src": "188:6:120"
                           },
                           {
                             "arguments": [
                               {
                                 "kind": "number",
                                 "nodeType": "YulLiteral",
-                                "src": "200:3:121",
+                                "src": "200:3:120",
                                 "type": "",
                                 "value": "224"
                               },
                               {
                                 "kind": "number",
                                 "nodeType": "YulLiteral",
-                                "src": "205:10:121",
+                                "src": "205:10:120",
                                 "type": "",
                                 "value": "0xffffffff"
                               }
@@ -105,31 +105,31 @@
                             "functionName": {
                               "name": "shl",
                               "nodeType": "YulIdentifier",
-                              "src": "196:3:121"
+                              "src": "196:3:120"
                             },
                             "nodeType": "YulFunctionCall",
-                            "src": "196:20:121"
+                            "src": "196:20:120"
                           }
                         ],
                         "functionName": {
                           "name": "and",
                           "nodeType": "YulIdentifier",
-                          "src": "184:3:121"
+                          "src": "184:3:120"
                         },
                         "nodeType": "YulFunctionCall",
-                        "src": "184:33:121"
+                        "src": "184:33:120"
                       }
                     ],
                     "functionName": {
                       "name": "mstore",
                       "nodeType": "YulIdentifier",
-                      "src": "166:6:121"
+                      "src": "166:6:120"
                     },
                     "nodeType": "YulFunctionCall",
-                    "src": "166:52:121"
+                    "src": "166:52:120"
                   },
                   "nodeType": "YulExpressionStatement",
-                  "src": "166:52:121"
+                  "src": "166:52:120"
                 }
               ]
             },
@@ -139,13 +139,13 @@
               {
                 "name": "headStart",
                 "nodeType": "YulTypedName",
-                "src": "90:9:121",
+                "src": "90:9:120",
                 "type": ""
               },
               {
                 "name": "value0",
                 "nodeType": "YulTypedName",
-                "src": "101:6:121",
+                "src": "101:6:120",
                 "type": ""
               }
             ],
@@ -153,65 +153,65 @@
               {
                 "name": "tail",
                 "nodeType": "YulTypedName",
-                "src": "112:4:121",
+                "src": "112:4:120",
                 "type": ""
               }
             ],
-            "src": "14:210:121"
+            "src": "14:210:120"
           }
         ]
       },
       "contents": "{\n    { }\n    function abi_encode_tuple_t_bytes4__to_t_bytes4__fromStack_library_reversed(headStart, value0) -> tail\n    {\n        tail := add(headStart, 32)\n        mstore(headStart, and(value0, shl(224, 0xffffffff)))\n    }\n}",
-      "id": 121,
+      "id": 120,
       "language": "Yul",
       "name": "#utility.yul"
     }
   ],
-  "sourceMap": "129:332:43:-:0;;;;;;;;;;;;;;;;;;;;;;;;;",
-  "deployedSourceMap": "129:332:43:-:0;;;;;;;;;;;;;;;;;;;;;;;;158:51;;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;;193:15;158:51;:::o;14:210:121:-;-1:-1:-1;;;;;;184:33:121;;;;166:52;;154:2;139:18;;121:103::o",
+  "sourceMap": "129:332:42:-:0;;;;;;;;;;;;;;;;;;;;;;;;;",
+  "deployedSourceMap": "129:332:42:-:0;;;;;;;;;;;;;;;;;;;;;;;;158:51;;;:::i;:::-;;;;;;;:::i;:::-;;;;;;;;;193:15;158:51;:::o;14:210:120:-;-1:-1:-1;;;;;;184:33:120;;;;166:52;;154:2;139:18;;121:103::o",
   "source": "// SPDX-License-Identifier: MIT\n\npragma solidity 0.7.6;\npragma abicoder v2;\n\nimport \"@rarible/royalties/contracts/LibPart.sol\";\n\nlibrary LibOrderDataV1 {\n    bytes4 constant public V1 = bytes4(keccak256(\"V1\"));\n\n    struct DataV1 {\n        LibPart.Part[] payouts;\n        LibPart.Part[] originFees;\n    }\n\n    function decodeOrderDataV1(bytes memory data) internal pure returns (DataV1 memory orderData) {\n        orderData = abi.decode(data, (DataV1));\n    }\n}\n",
   "sourcePath": "@rarible/exchange-v2/contracts/LibOrderDataV1.sol",
   "ast": {
     "absolutePath": "@rarible/exchange-v2/contracts/LibOrderDataV1.sol",
     "exportedSymbols": {
       "LibOrderDataV1": [
-        5489
+        5308
       ],
       "LibPart": [
-        9194
+        8699
       ]
     },
-    "id": 5490,
+    "id": 5309,
     "license": "MIT",
     "nodeType": "SourceUnit",
     "nodes": [
       {
-        "id": 5454,
+        "id": 5273,
         "literals": [
           "solidity",
           "0.7",
           ".6"
         ],
         "nodeType": "PragmaDirective",
-        "src": "33:22:43"
+        "src": "33:22:42"
       },
       {
-        "id": 5455,
+        "id": 5274,
         "literals": [
           "abicoder",
           "v2"
         ],
         "nodeType": "PragmaDirective",
-        "src": "56:19:43"
+        "src": "56:19:42"
       },
       {
         "absolutePath": "@rarible/royalties/contracts/LibPart.sol",
         "file": "@rarible/royalties/contracts/LibPart.sol",
-        "id": 5456,
+        "id": 5275,
         "nodeType": "ImportDirective",
-        "scope": 5490,
-        "sourceUnit": 9195,
-        "src": "77:50:43",
+        "scope": 5309,
+        "sourceUnit": 8700,
+        "src": "77:50:42",
         "symbolAliases": [],
         "unitAlias": ""
       },
@@ -221,9 +221,9 @@
         "contractDependencies": [],
         "contractKind": "library",
         "fullyImplemented": true,
-        "id": 5489,
+        "id": 5308,
         "linearizedBaseContracts": [
-          5489
+          5308
         ],
         "name": "LibOrderDataV1",
         "nodeType": "ContractDefinition",
@@ -231,12 +231,12 @@
           {
             "constant": true,
             "functionSelector": "3ee569bf",
-            "id": 5464,
+            "id": 5283,
             "mutability": "constant",
             "name": "V1",
             "nodeType": "VariableDeclaration",
-            "scope": 5489,
-            "src": "158:51:43",
+            "scope": 5308,
+            "src": "158:51:42",
             "stateVariable": true,
             "storageLocation": "default",
             "typeDescriptions": {
@@ -244,10 +244,10 @@
               "typeString": "bytes4"
             },
             "typeName": {
-              "id": 5457,
+              "id": 5276,
               "name": "bytes4",
               "nodeType": "ElementaryTypeName",
-              "src": "158:6:43",
+              "src": "158:6:42",
               "typeDescriptions": {
                 "typeIdentifier": "t_bytes4",
                 "typeString": "bytes4"
@@ -259,14 +259,14 @@
                   "arguments": [
                     {
                       "hexValue": "5631",
-                      "id": 5461,
+                      "id": 5280,
                       "isConstant": false,
                       "isLValue": false,
                       "isPure": true,
                       "kind": "string",
                       "lValueRequested": false,
                       "nodeType": "Literal",
-                      "src": "203:4:43",
+                      "src": "203:4:42",
                       "typeDescriptions": {
                         "typeIdentifier": "t_stringliteral_4c23426613a5dc69e08fbd2787e6210aa679d4522e95a89d4dd88c4fd13a2283",
                         "typeString": "literal_string \"V1\""
@@ -281,18 +281,18 @@
                         "typeString": "literal_string \"V1\""
                       }
                     ],
-                    "id": 5460,
+                    "id": 5279,
                     "name": "keccak256",
                     "nodeType": "Identifier",
                     "overloadedDeclarations": [],
                     "referencedDeclaration": 4294967288,
-                    "src": "193:9:43",
+                    "src": "193:9:42",
                     "typeDescriptions": {
                       "typeIdentifier": "t_function_keccak256_pure$_t_bytes_memory_ptr_$returns$_t_bytes32_$",
                       "typeString": "function (bytes memory) pure returns (bytes32)"
                     }
                   },
-                  "id": 5462,
+                  "id": 5281,
                   "isConstant": false,
                   "isLValue": false,
                   "isPure": true,
@@ -300,7 +300,7 @@
                   "lValueRequested": false,
                   "names": [],
                   "nodeType": "FunctionCall",
-                  "src": "193:15:43",
+                  "src": "193:15:42",
                   "tryCall": false,
                   "typeDescriptions": {
                     "typeIdentifier": "t_bytes32",
@@ -315,26 +315,26 @@
                     "typeString": "bytes32"
                   }
                 ],
-                "id": 5459,
+                "id": 5278,
                 "isConstant": false,
                 "isLValue": false,
                 "isPure": true,
                 "lValueRequested": false,
                 "nodeType": "ElementaryTypeNameExpression",
-                "src": "186:6:43",
+                "src": "186:6:42",
                 "typeDescriptions": {
                   "typeIdentifier": "t_type$_t_bytes4_$",
                   "typeString": "type(bytes4)"
                 },
                 "typeName": {
-                  "id": 5458,
+                  "id": 5277,
                   "name": "bytes4",
                   "nodeType": "ElementaryTypeName",
-                  "src": "186:6:43",
+                  "src": "186:6:42",
                   "typeDescriptions": {}
                 }
               },
-              "id": 5463,
+              "id": 5282,
               "isConstant": false,
               "isLValue": false,
               "isPure": true,
@@ -342,7 +342,7 @@
               "lValueRequested": false,
               "names": [],
               "nodeType": "FunctionCall",
-              "src": "186:23:43",
+              "src": "186:23:42",
               "tryCall": false,
               "typeDescriptions": {
                 "typeIdentifier": "t_bytes4",
@@ -353,39 +353,39 @@
           },
           {
             "canonicalName": "LibOrderDataV1.DataV1",
-            "id": 5471,
+            "id": 5290,
             "members": [
               {
                 "constant": false,
-                "id": 5467,
+                "id": 5286,
                 "mutability": "mutable",
                 "name": "payouts",
                 "nodeType": "VariableDeclaration",
-                "scope": 5471,
-                "src": "240:22:43",
+                "scope": 5290,
+                "src": "240:22:42",
                 "stateVariable": false,
                 "storageLocation": "default",
                 "typeDescriptions": {
-                  "typeIdentifier": "t_array$_t_struct$_Part_$9174_storage_$dyn_storage_ptr",
+                  "typeIdentifier": "t_array$_t_struct$_Part_$8679_storage_$dyn_storage_ptr",
                   "typeString": "struct LibPart.Part[]"
                 },
                 "typeName": {
                   "baseType": {
-                    "id": 5465,
+                    "id": 5284,
                     "name": "LibPart.Part",
                     "nodeType": "UserDefinedTypeName",
-                    "referencedDeclaration": 9174,
-                    "src": "240:12:43",
+                    "referencedDeclaration": 8679,
+                    "src": "240:12:42",
                     "typeDescriptions": {
-                      "typeIdentifier": "t_struct$_Part_$9174_storage_ptr",
+                      "typeIdentifier": "t_struct$_Part_$8679_storage_ptr",
                       "typeString": "struct LibPart.Part"
                     }
                   },
-                  "id": 5466,
+                  "id": 5285,
                   "nodeType": "ArrayTypeName",
-                  "src": "240:14:43",
+                  "src": "240:14:42",
                   "typeDescriptions": {
-                    "typeIdentifier": "t_array$_t_struct$_Part_$9174_storage_$dyn_storage_ptr",
+                    "typeIdentifier": "t_array$_t_struct$_Part_$8679_storage_$dyn_storage_ptr",
                     "typeString": "struct LibPart.Part[]"
                   }
                 },
@@ -393,35 +393,35 @@
               },
               {
                 "constant": false,
-                "id": 5470,
+                "id": 5289,
                 "mutability": "mutable",
                 "name": "originFees",
                 "nodeType": "VariableDeclaration",
-                "scope": 5471,
-                "src": "272:25:43",
+                "scope": 5290,
+                "src": "272:25:42",
                 "stateVariable": false,
                 "storageLocation": "default",
                 "typeDescriptions": {
-                  "typeIdentifier": "t_array$_t_struct$_Part_$9174_storage_$dyn_storage_ptr",
+                  "typeIdentifier": "t_array$_t_struct$_Part_$8679_storage_$dyn_storage_ptr",
                   "typeString": "struct LibPart.Part[]"
                 },
                 "typeName": {
                   "baseType": {
-                    "id": 5468,
+                    "id": 5287,
                     "name": "LibPart.Part",
                     "nodeType": "UserDefinedTypeName",
-                    "referencedDeclaration": 9174,
-                    "src": "272:12:43",
+                    "referencedDeclaration": 8679,
+                    "src": "272:12:42",
                     "typeDescriptions": {
-                      "typeIdentifier": "t_struct$_Part_$9174_storage_ptr",
+                      "typeIdentifier": "t_struct$_Part_$8679_storage_ptr",
                       "typeString": "struct LibPart.Part"
                     }
                   },
-                  "id": 5469,
+                  "id": 5288,
                   "nodeType": "ArrayTypeName",
-                  "src": "272:14:43",
+                  "src": "272:14:42",
                   "typeDescriptions": {
-                    "typeIdentifier": "t_array$_t_struct$_Part_$9174_storage_$dyn_storage_ptr",
+                    "typeIdentifier": "t_array$_t_struct$_Part_$8679_storage_$dyn_storage_ptr",
                     "typeString": "struct LibPart.Part[]"
                   }
                 },
@@ -430,32 +430,32 @@
             ],
             "name": "DataV1",
             "nodeType": "StructDefinition",
-            "scope": 5489,
-            "src": "216:88:43",
+            "scope": 5308,
+            "src": "216:88:42",
             "visibility": "public"
           },
           {
             "body": {
-              "id": 5487,
+              "id": 5306,
               "nodeType": "Block",
-              "src": "404:55:43",
+              "src": "404:55:42",
               "statements": [
                 {
                   "expression": {
-                    "id": 5485,
+                    "id": 5304,
                     "isConstant": false,
                     "isLValue": false,
                     "isPure": false,
                     "lValueRequested": false,
                     "leftHandSide": {
-                      "id": 5478,
+                      "id": 5297,
                       "name": "orderData",
                       "nodeType": "Identifier",
                       "overloadedDeclarations": [],
-                      "referencedDeclaration": 5476,
-                      "src": "414:9:43",
+                      "referencedDeclaration": 5295,
+                      "src": "414:9:42",
                       "typeDescriptions": {
-                        "typeIdentifier": "t_struct$_DataV1_$5471_memory_ptr",
+                        "typeIdentifier": "t_struct$_DataV1_$5290_memory_ptr",
                         "typeString": "struct LibOrderDataV1.DataV1 memory"
                       }
                     },
@@ -464,12 +464,12 @@
                     "rightHandSide": {
                       "arguments": [
                         {
-                          "id": 5481,
+                          "id": 5300,
                           "name": "data",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
-                          "referencedDeclaration": 5473,
-                          "src": "437:4:43",
+                          "referencedDeclaration": 5292,
+                          "src": "437:4:42",
                           "typeDescriptions": {
                             "typeIdentifier": "t_bytes_memory_ptr",
                             "typeString": "bytes memory"
@@ -478,28 +478,28 @@
                         {
                           "components": [
                             {
-                              "id": 5482,
+                              "id": 5301,
                               "name": "DataV1",
                               "nodeType": "Identifier",
                               "overloadedDeclarations": [],
-                              "referencedDeclaration": 5471,
-                              "src": "444:6:43",
+                              "referencedDeclaration": 5290,
+                              "src": "444:6:42",
                               "typeDescriptions": {
-                                "typeIdentifier": "t_type$_t_struct$_DataV1_$5471_storage_ptr_$",
+                                "typeIdentifier": "t_type$_t_struct$_DataV1_$5290_storage_ptr_$",
                                 "typeString": "type(struct LibOrderDataV1.DataV1 storage pointer)"
                               }
                             }
                           ],
-                          "id": 5483,
+                          "id": 5302,
                           "isConstant": false,
                           "isInlineArray": false,
                           "isLValue": false,
                           "isPure": true,
                           "lValueRequested": false,
                           "nodeType": "TupleExpression",
-                          "src": "443:8:43",
+                          "src": "443:8:42",
                           "typeDescriptions": {
-                            "typeIdentifier": "t_type$_t_struct$_DataV1_$5471_storage_ptr_$",
+                            "typeIdentifier": "t_type$_t_struct$_DataV1_$5290_storage_ptr_$",
                             "typeString": "type(struct LibOrderDataV1.DataV1 storage pointer)"
                           }
                         }
@@ -511,36 +511,36 @@
                             "typeString": "bytes memory"
                           },
                           {
-                            "typeIdentifier": "t_type$_t_struct$_DataV1_$5471_storage_ptr_$",
+                            "typeIdentifier": "t_type$_t_struct$_DataV1_$5290_storage_ptr_$",
                             "typeString": "type(struct LibOrderDataV1.DataV1 storage pointer)"
                           }
                         ],
                         "expression": {
-                          "id": 5479,
+                          "id": 5298,
                           "name": "abi",
                           "nodeType": "Identifier",
                           "overloadedDeclarations": [],
                           "referencedDeclaration": 4294967295,
-                          "src": "426:3:43",
+                          "src": "426:3:42",
                           "typeDescriptions": {
                             "typeIdentifier": "t_magic_abi",
                             "typeString": "abi"
                           }
                         },
-                        "id": 5480,
+                        "id": 5299,
                         "isConstant": false,
                         "isLValue": false,
                         "isPure": true,
                         "lValueRequested": false,
                         "memberName": "decode",
                         "nodeType": "MemberAccess",
-                        "src": "426:10:43",
+                        "src": "426:10:42",
                         "typeDescriptions": {
                           "typeIdentifier": "t_function_abidecode_pure$__$returns$__$",
                           "typeString": "function () pure"
                         }
                       },
-                      "id": 5484,
+                      "id": 5303,
                       "isConstant": false,
                       "isLValue": false,
                       "isPure": false,
@@ -548,43 +548,43 @@
                       "lValueRequested": false,
                       "names": [],
                       "nodeType": "FunctionCall",
-                      "src": "426:26:43",
+                      "src": "426:26:42",
                       "tryCall": false,
                       "typeDescriptions": {
-                        "typeIdentifier": "t_struct$_DataV1_$5471_memory_ptr",
+                        "typeIdentifier": "t_struct$_DataV1_$5290_memory_ptr",
                         "typeString": "struct LibOrderDataV1.DataV1 memory"
                       }
                     },
-                    "src": "414:38:43",
+                    "src": "414:38:42",
                     "typeDescriptions": {
-                      "typeIdentifier": "t_struct$_DataV1_$5471_memory_ptr",
+                      "typeIdentifier": "t_struct$_DataV1_$5290_memory_ptr",
                       "typeString": "struct LibOrderDataV1.DataV1 memory"
                     }
                   },
-                  "id": 5486,
+                  "id": 5305,
                   "nodeType": "ExpressionStatement",
-                  "src": "414:38:43"
+                  "src": "414:38:42"
                 }
               ]
             },
-            "id": 5488,
+            "id": 5307,
             "implemented": true,
             "kind": "function",
             "modifiers": [],
             "name": "decodeOrderDataV1",
             "nodeType": "FunctionDefinition",
             "parameters": {
-              "id": 5474,
+              "id": 5293,
               "nodeType": "ParameterList",
               "parameters": [
                 {
                   "constant": false,
-                  "id": 5473,
+                  "id": 5292,
                   "mutability": "mutable",
                   "name": "data",
                   "nodeType": "VariableDeclaration",
-                  "scope": 5488,
-                  "src": "337:17:43",
+                  "scope": 5307,
+                  "src": "337:17:42",
                   "stateVariable": false,
                   "storageLocation": "memory",
                   "typeDescriptions": {
@@ -592,10 +592,10 @@
                     "typeString": "bytes"
                   },
                   "typeName": {
-                    "id": 5472,
+                    "id": 5291,
                     "name": "bytes",
                     "nodeType": "ElementaryTypeName",
-                    "src": "337:5:43",
+                    "src": "337:5:42",
                     "typeDescriptions": {
                       "typeIdentifier": "t_bytes_storage_ptr",
                       "typeString": "bytes"
@@ -604,64 +604,64 @@
                   "visibility": "internal"
                 }
               ],
-              "src": "336:19:43"
+              "src": "336:19:42"
             },
             "returnParameters": {
-              "id": 5477,
+              "id": 5296,
               "nodeType": "ParameterList",
               "parameters": [
                 {
                   "constant": false,
-                  "id": 5476,
+                  "id": 5295,
                   "mutability": "mutable",
                   "name": "orderData",
                   "nodeType": "VariableDeclaration",
-                  "scope": 5488,
-                  "src": "379:23:43",
+                  "scope": 5307,
+                  "src": "379:23:42",
                   "stateVariable": false,
                   "storageLocation": "memory",
                   "typeDescriptions": {
-                    "typeIdentifier": "t_struct$_DataV1_$5471_memory_ptr",
+                    "typeIdentifier": "t_struct$_DataV1_$5290_memory_ptr",
                     "typeString": "struct LibOrderDataV1.DataV1"
                   },
                   "typeName": {
-                    "id": 5475,
+                    "id": 5294,
                     "name": "DataV1",
                     "nodeType": "UserDefinedTypeName",
-                    "referencedDeclaration": 5471,
-                    "src": "379:6:43",
+                    "referencedDeclaration": 5290,
+                    "src": "379:6:42",
                     "typeDescriptions": {
-                      "typeIdentifier": "t_struct$_DataV1_$5471_storage_ptr",
+                      "typeIdentifier": "t_struct$_DataV1_$5290_storage_ptr",
                       "typeString": "struct LibOrderDataV1.DataV1"
                     }
                   },
                   "visibility": "internal"
                 }
               ],
-              "src": "378:25:43"
+              "src": "378:25:42"
             },
-            "scope": 5489,
-            "src": "310:149:43",
+            "scope": 5308,
+            "src": "310:149:42",
             "stateMutability": "pure",
             "virtual": false,
             "visibility": "internal"
           }
         ],
-        "scope": 5490,
-        "src": "129:332:43"
+        "scope": 5309,
+        "src": "129:332:42"
       }
     ],
-    "src": "33:429:43"
+    "src": "33:429:42"
   },
   "legacyAST": {
     "attributes": {
       "absolutePath": "@rarible/exchange-v2/contracts/LibOrderDataV1.sol",
       "exportedSymbols": {
         "LibOrderDataV1": [
-          5489
+          5308
         ],
         "LibPart": [
-          9194
+          8699
         ]
       },
       "license": "MIT"
@@ -675,9 +675,9 @@
             ".6"
           ]
         },
-        "id": 5454,
+        "id": 5273,
         "name": "PragmaDirective",
-        "src": "33:22:43"
+        "src": "33:22:42"
       },
       {
         "attributes": {
@@ -686,24 +686,24 @@
             "v2"
           ]
         },
-        "id": 5455,
+        "id": 5274,
         "name": "PragmaDirective",
-        "src": "56:19:43"
+        "src": "56:19:42"
       },
       {
         "attributes": {
-          "SourceUnit": 9195,
+          "SourceUnit": 8700,
           "absolutePath": "@rarible/royalties/contracts/LibPart.sol",
           "file": "@rarible/royalties/contracts/LibPart.sol",
-          "scope": 5490,
+          "scope": 5309,
           "symbolAliases": [
             null
           ],
           "unitAlias": ""
         },
-        "id": 5456,
+        "id": 5275,
         "name": "ImportDirective",
-        "src": "77:50:43"
+        "src": "77:50:42"
       },
       {
         "attributes": {
@@ -717,10 +717,10 @@
           "contractKind": "library",
           "fullyImplemented": true,
           "linearizedBaseContracts": [
-            5489
+            5308
           ],
           "name": "LibOrderDataV1",
-          "scope": 5490
+          "scope": 5309
         },
         "children": [
           {
@@ -729,7 +729,7 @@
               "functionSelector": "3ee569bf",
               "mutability": "constant",
               "name": "V1",
-              "scope": 5489,
+              "scope": 5308,
               "stateVariable": true,
               "storageLocation": "default",
               "type": "bytes4",
@@ -741,9 +741,9 @@
                   "name": "bytes4",
                   "type": "bytes4"
                 },
-                "id": 5457,
+                "id": 5276,
                 "name": "ElementaryTypeName",
-                "src": "158:6:43"
+                "src": "158:6:42"
               },
               {
                 "attributes": {
@@ -779,14 +779,14 @@
                         "attributes": {
                           "name": "bytes4"
                         },
-                        "id": 5458,
+                        "id": 5277,
                         "name": "ElementaryTypeName",
-                        "src": "186:6:43"
+                        "src": "186:6:42"
                       }
                     ],
-                    "id": 5459,
+                    "id": 5278,
                     "name": "ElementaryTypeNameExpression",
-                    "src": "186:6:43"
+                    "src": "186:6:42"
                   },
                   {
                     "attributes": {
@@ -818,9 +818,9 @@
                           "type": "function (bytes memory) pure returns (bytes32)",
                           "value": "keccak256"
                         },
-                        "id": 5460,
+                        "id": 5279,
                         "name": "Identifier",
-                        "src": "193:9:43"
+                        "src": "193:9:42"
                       },
                       {
                         "attributes": {
@@ -833,30 +833,30 @@
                           "type": "literal_string \"V1\"",
                           "value": "V1"
                         },
-                        "id": 5461,
+                        "id": 5280,
                         "name": "Literal",
-                        "src": "203:4:43"
+                        "src": "203:4:42"
                       }
                     ],
-                    "id": 5462,
+                    "id": 5281,
                     "name": "FunctionCall",
-                    "src": "193:15:43"
+                    "src": "193:15:42"
                   }
                 ],
-                "id": 5463,
+                "id": 5282,
                 "name": "FunctionCall",
-                "src": "186:23:43"
+                "src": "186:23:42"
               }
             ],
-            "id": 5464,
+            "id": 5283,
             "name": "VariableDeclaration",
-            "src": "158:51:43"
+            "src": "158:51:42"
           },
           {
             "attributes": {
               "canonicalName": "LibOrderDataV1.DataV1",
               "name": "DataV1",
-              "scope": 5489,
+              "scope": 5308,
               "visibility": "public"
             },
             "children": [
@@ -865,7 +865,7 @@
                   "constant": false,
                   "mutability": "mutable",
                   "name": "payouts",
-                  "scope": 5471,
+                  "scope": 5290,
                   "stateVariable": false,
                   "storageLocation": "default",
                   "type": "struct LibPart.Part[]",
@@ -880,29 +880,29 @@
                       {
                         "attributes": {
                           "name": "LibPart.Part",
-                          "referencedDeclaration": 9174,
+                          "referencedDeclaration": 8679,
                           "type": "struct LibPart.Part"
                         },
-                        "id": 5465,
+                        "id": 5284,
                         "name": "UserDefinedTypeName",
-                        "src": "240:12:43"
+                        "src": "240:12:42"
                       }
                     ],
-                    "id": 5466,
+                    "id": 5285,
                     "name": "ArrayTypeName",
-                    "src": "240:14:43"
+                    "src": "240:14:42"
                   }
                 ],
-                "id": 5467,
+                "id": 5286,
                 "name": "VariableDeclaration",
-                "src": "240:22:43"
+                "src": "240:22:42"
               },
               {
                 "attributes": {
                   "constant": false,
                   "mutability": "mutable",
                   "name": "originFees",
-                  "scope": 5471,
+                  "scope": 5290,
                   "stateVariable": false,
                   "storageLocation": "default",
                   "type": "struct LibPart.Part[]",
@@ -917,27 +917,27 @@
                       {
                         "attributes": {
                           "name": "LibPart.Part",
-                          "referencedDeclaration": 9174,
+                          "referencedDeclaration": 8679,
                           "type": "struct LibPart.Part"
                         },
-                        "id": 5468,
+                        "id": 5287,
                         "name": "UserDefinedTypeName",
-                        "src": "272:12:43"
+                        "src": "272:12:42"
                       }
                     ],
-                    "id": 5469,
+                    "id": 5288,
                     "name": "ArrayTypeName",
-                    "src": "272:14:43"
+                    "src": "272:14:42"
                   }
                 ],
-                "id": 5470,
+                "id": 5289,
                 "name": "VariableDeclaration",
-                "src": "272:25:43"
+                "src": "272:25:42"
               }
             ],
-            "id": 5471,
+            "id": 5290,
             "name": "StructDefinition",
-            "src": "216:88:43"
+            "src": "216:88:42"
           },
           {
             "attributes": {
@@ -948,7 +948,7 @@
                 null
               ],
               "name": "decodeOrderDataV1",
-              "scope": 5489,
+              "scope": 5308,
               "stateMutability": "pure",
               "virtual": false,
               "visibility": "internal"
@@ -961,7 +961,7 @@
                       "constant": false,
                       "mutability": "mutable",
                       "name": "data",
-                      "scope": 5488,
+                      "scope": 5307,
                       "stateVariable": false,
                       "storageLocation": "memory",
                       "type": "bytes",
@@ -973,19 +973,19 @@
                           "name": "bytes",
                           "type": "bytes"
                         },
-                        "id": 5472,
+                        "id": 5291,
                         "name": "ElementaryTypeName",
-                        "src": "337:5:43"
+                        "src": "337:5:42"
                       }
                     ],
-                    "id": 5473,
+                    "id": 5292,
                     "name": "VariableDeclaration",
-                    "src": "337:17:43"
+                    "src": "337:17:42"
                   }
                 ],
-                "id": 5474,
+                "id": 5293,
                 "name": "ParameterList",
-                "src": "336:19:43"
+                "src": "336:19:42"
               },
               {
                 "children": [
@@ -994,7 +994,7 @@
                       "constant": false,
                       "mutability": "mutable",
                       "name": "orderData",
-                      "scope": 5488,
+                      "scope": 5307,
                       "stateVariable": false,
                       "storageLocation": "memory",
                       "type": "struct LibOrderDataV1.DataV1",
@@ -1004,22 +1004,22 @@
                       {
                         "attributes": {
                           "name": "DataV1",
-                          "referencedDeclaration": 5471,
+                          "referencedDeclaration": 5290,
                           "type": "struct LibOrderDataV1.DataV1"
                         },
-                        "id": 5475,
+                        "id": 5294,
                         "name": "UserDefinedTypeName",
-                        "src": "379:6:43"
+                        "src": "379:6:42"
                       }
                     ],
-                    "id": 5476,
+                    "id": 5295,
                     "name": "VariableDeclaration",
-                    "src": "379:23:43"
+                    "src": "379:23:42"
                   }
                 ],
-                "id": 5477,
+                "id": 5296,
                 "name": "ParameterList",
-                "src": "378:25:43"
+                "src": "378:25:42"
               },
               {
                 "children": [
@@ -1040,13 +1040,13 @@
                               "overloadedDeclarations": [
                                 null
                               ],
-                              "referencedDeclaration": 5476,
+                              "referencedDeclaration": 5295,
                               "type": "struct LibOrderDataV1.DataV1 memory",
                               "value": "orderData"
                             },
-                            "id": 5478,
+                            "id": 5297,
                             "name": "Identifier",
-                            "src": "414:9:43"
+                            "src": "414:9:42"
                           },
                           {
                             "attributes": {
@@ -1071,7 +1071,7 @@
                                       "typeString": "bytes memory"
                                     },
                                     {
-                                      "typeIdentifier": "t_type$_t_struct$_DataV1_$5471_storage_ptr_$",
+                                      "typeIdentifier": "t_type$_t_struct$_DataV1_$5290_storage_ptr_$",
                                       "typeString": "type(struct LibOrderDataV1.DataV1 storage pointer)"
                                     }
                                   ],
@@ -1092,27 +1092,27 @@
                                       "type": "abi",
                                       "value": "abi"
                                     },
-                                    "id": 5479,
+                                    "id": 5298,
                                     "name": "Identifier",
-                                    "src": "426:3:43"
+                                    "src": "426:3:42"
                                   }
                                 ],
-                                "id": 5480,
+                                "id": 5299,
                                 "name": "MemberAccess",
-                                "src": "426:10:43"
+                                "src": "426:10:42"
                               },
                               {
                                 "attributes": {
                                   "overloadedDeclarations": [
                                     null
                                   ],
-                                  "referencedDeclaration": 5473,
+                                  "referencedDeclaration": 5292,
                                   "type": "bytes memory",
                                   "value": "data"
                                 },
-                                "id": 5481,
+                                "id": 5300,
                                 "name": "Identifier",
-                                "src": "437:4:43"
+                                "src": "437:4:42"
                               },
                               {
                                 "attributes": {
@@ -1129,53 +1129,53 @@
                                       "overloadedDeclarations": [
                                         null
                                       ],
-                                      "referencedDeclaration": 5471,
+                                      "referencedDeclaration": 5290,
                                       "type": "type(struct LibOrderDataV1.DataV1 storage pointer)",
                                       "value": "DataV1"
                                     },
-                                    "id": 5482,
+                                    "id": 5301,
                                     "name": "Identifier",
-                                    "src": "444:6:43"
+                                    "src": "444:6:42"
                                   }
                                 ],
-                                "id": 5483,
+                                "id": 5302,
                                 "name": "TupleExpression",
-                                "src": "443:8:43"
+                                "src": "443:8:42"
                               }
                             ],
-                            "id": 5484,
+                            "id": 5303,
                             "name": "FunctionCall",
-                            "src": "426:26:43"
+                            "src": "426:26:42"
                           }
                         ],
-                        "id": 5485,
+                        "id": 5304,
                         "name": "Assignment",
-                        "src": "414:38:43"
+                        "src": "414:38:42"
                       }
                     ],
-                    "id": 5486,
+                    "id": 5305,
                     "name": "ExpressionStatement",
-                    "src": "414:38:43"
+                    "src": "414:38:42"
                   }
                 ],
-                "id": 5487,
+                "id": 5306,
                 "name": "Block",
-                "src": "404:55:43"
+                "src": "404:55:42"
               }
             ],
-            "id": 5488,
+            "id": 5307,
             "name": "FunctionDefinition",
-            "src": "310:149:43"
+            "src": "310:149:42"
           }
         ],
-        "id": 5489,
+        "id": 5308,
         "name": "ContractDefinition",
-        "src": "129:332:43"
+        "src": "129:332:42"
       }
     ],
-    "id": 5490,
+    "id": 5309,
     "name": "SourceUnit",
-    "src": "33:429:43"
+    "src": "33:429:42"
   },
   "compiler": {
     "name": "solc",
@@ -1183,7 +1183,7 @@
   },
   "networks": {},
   "schemaVersion": "3.4.3",
-  "updatedAt": "2021-10-21T16:35:18.172Z",
+  "updatedAt": "2021-11-03T09:28:44.701Z",
   "devdoc": {
     "kind": "dev",
     "methods": {},
