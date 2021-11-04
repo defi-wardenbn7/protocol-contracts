@@ -14,8 +14,4 @@ contract TestERC721WithRoyaltyV2981 is Initializable, Royalties2981TestImpl, ERC
         _registerInterface(LibRoyalties2981._INTERFACE_ID_ROYALTIES);
         __Ownable_init_unchained();
     }
-//    function mint(address to, uint tokenId, LibPart.Part[] memory _fees) external {
-//        _mint(to, tokenId);
-//        _saveRoyalties(tokenId, _fees);
-//    }
 }
