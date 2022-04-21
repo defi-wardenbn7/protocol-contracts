@@ -3,14 +3,15 @@
 pragma solidity 0.7.6;
 pragma abicoder v2;
 
-import "./lib/LibTransfer.sol";
+import "@rarible/exchange-v2/contracts/lib/LibTransfer.sol";
+import "@rarible/exchange-v2/contracts/lib/BpLibrary.sol";
 import "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol";
 import "@rarible/exchange-interfaces/contracts/IWyvernExchange.sol";
 import "@rarible/exchange-interfaces/contracts/IExchangeV2.sol";
 import "@rarible/royalties/contracts/LibPart.sol";
-import "./lib/BpLibrary.sol";
 
-contract ExchangeBulkV2 is OwnableUpgradeable {
+
+contract ExchangeWrapper is OwnableUpgradeable {
     using LibTransfer for address;
     using BpLibrary for uint;
     using SafeMathUpgradeable for uint;

@@ -1,13 +1,13 @@
 const { deployProxy, upgradeProxy } = require('@openzeppelin/truffle-upgrades');
-const ExchangeBulkV2 = artifacts.require("ExchangeBulkV2.sol");
+const ExchangeBulkV2 = artifacts.require("ExchangeWrapper.sol");
 const ExchangeBulkV2Test = artifacts.require("ExchangeBulkV2Test.sol");
-const ExchangeV2 = artifacts.require("ExchangeV2.sol");
+const ExchangeV2 = artifacts.require("ExchangeV2Test.sol");
 const TestERC20 = artifacts.require("TestERC20.sol");
 const TestERC721 = artifacts.require("TestERC721.sol");
 const TestERC1155 = artifacts.require("TestERC1155.sol");
 const TransferProxyTest = artifacts.require("TransferProxyTest.sol");
 const ERC20TransferProxyTest = artifacts.require("ERC20TransferProxyTest.sol");
-const truffleAssert = require('truffle-assertions');
+
 const TestRoyaltiesRegistry = artifacts.require("TestRoyaltiesRegistry.sol");
 const RaribleTransferManagerTest = artifacts.require("RaribleTransferManagerTest.sol");
 
@@ -18,6 +18,7 @@ const WyvernTokenTransferProxy = artifacts.require("WyvernTokenTransferProxy");
 const MerkleValidator = artifacts.require("MerkleValidator");
 const WyvernProxyRegistry = artifacts.require("WyvernProxyRegistry");
 
+const truffleAssert = require('truffle-assertions');
 const { Order, OpenSeaOrdersInput, TradeData, Asset, sign } = require("../order");
 const EIP712 = require("../EIP712");
 const { expectThrow, verifyBalanceChange } = require("@daonomic/tests-common");
