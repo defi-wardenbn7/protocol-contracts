@@ -19,9 +19,6 @@ module.exports = async function (deployer, network) {
 
 };
 
-
-
-
 async function updateExchange(exchangeV2toDeploy, deployer) {
   const existing = await exchangeV2toDeploy.deployed();
   await upgradeProxy(existing.address, exchangeV2toDeploy, { deployer });
