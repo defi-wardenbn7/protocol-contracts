@@ -103975,10 +103975,16 @@
       "links": {},
       "address": "0xAEe0eb707a23fEe852C43b5Eb22030a25A729937",
       "transactionHash": "0xd07da59d6110e10ee42efa8a10e947226cc3c341a38eaa44f65c322807a6559f"
+    },
+    "1261120": {
+      "events": {},
+      "links": {},
+      "address": "0x812afFA8f77C027C8199f9aD4472111ee4a027Dc",
+      "transactionHash": "0x4af8f18af93d6e9bed15a325667a6ac6863fed51b9a33287c746c8b9ebe00d31"
     }
   },
-  "schemaVersion": "3.4.13",
-  "updatedAt": "2023-08-30T06:46:23.503Z",
+  "schemaVersion": "3.4.3",
+  "updatedAt": "2023-10-24T13:51:58.528Z",
   "devdoc": {
     "kind": "dev",
     "methods": {
